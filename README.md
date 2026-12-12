@@ -42,7 +42,7 @@ pip install pyautogui pygetwindow "pyscreeze==0.1.28"
 Copy the `manualmode` folder from this repository into Claude Code's skills folder:
 
 ```powershell
-git clone https://github.com/renaninacio040708-pixel/claude-skill-manualmode.git
+git clone https://github.com/MisterDashBR/claude-skill-manualmode.git
 Copy-Item -Recurse .\claude-skill-manualmode\manualmode "$env:USERPROFILE\.claude\skills\manualmode"
 ```
 
@@ -64,7 +64,7 @@ Instalação:
 
 ```powershell
 pip install pyautogui pygetwindow "pyscreeze==0.1.28"
-git clone https://github.com/renaninacio040708-pixel/claude-skill-manualmode.git
+git clone https://github.com/MisterDashBR/claude-skill-manualmode.git
 Copy-Item -Recurse .\claude-skill-manualmode\manualmode "$env:USERPROFILE\.claude\skills\manualmode"
 ```
 
